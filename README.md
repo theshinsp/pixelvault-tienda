@@ -6,7 +6,7 @@ Proyecto en parejas de *Programación Web Avanzada*. **Versión 1: API REST con 
 
 | Persona | Nombre                        | Rama     |
 |---|-------------------------------|----------|
-| A | _Shinsung Park_(theshinsp)    | `shin`   |
+| A | _Shinsung Park_               | `shin`   |
 | B | _José Miguel Marcos Guerrero_ | `josemi` |
 
 Ramas de integración: `develop` (trabajo conjunto) y `main` (versiones entregadas, con etiqueta `v1`).
